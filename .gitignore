@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env & secrets
+.env
+.env.local
+.env.production
+
+# Uploads & logs
+backend/uploads/
+*.log
+.pytest_cache/
+htmlcov/
+.coverage
